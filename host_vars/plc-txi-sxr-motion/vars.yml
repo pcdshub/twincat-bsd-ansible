@@ -1,5 +1,5 @@
 ---
-ansible_host: plc-tst-sxr-motion
+ansible_host: plc-txi-sxr-motion
 fixed_xar_version: 4026.3.55
 
 # Uncomment any setting below and change it to override a default setting.
@@ -134,4 +134,4 @@ fixed_xar_version: 4026.3.55
 ## Use the backup/restore tools from plcsnapshots repo
 install_plcsnapshotd: true
 install_ncsnapshotd: true
-plcsnapshots_version: R1.1.0
+plcsnapshots_version: R1.2.0
