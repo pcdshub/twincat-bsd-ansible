@@ -19,6 +19,7 @@ tcbsd_plcs:
 kfe_all:
   hosts:
     plc-kfe-n2:
+    plc-kfe-motion:
 tmo_all:
   hosts:
     172.21.132.204:
@@ -51,6 +52,7 @@ rix_all:
 txi_all:
   hosts:
     plc-txi-sxr-mot-bsd:
+    plc-txi-sxr-motion:
     plc-txi-sxr-vac:
     plc-txi-sxr-vac-bsd:
 lfe_all:
@@ -63,6 +65,7 @@ xpp_all:
     plc-xpp-endstation:
     plc-xpp-lodcm:
     plc-xpp-motion:
+    plc-xpp-pulsepicker-motion:
     plc-xpp-tfs:
     plc-xpp-vac:
 xcs_all:
@@ -95,14 +98,11 @@ tst_all:
     plc-tst-bsd-it:
     plc-tst-bsd1:
     plc-tst-bsd2:
-    plc-tst-kfe-motion:
     plc-tst-mkr-01:
     plc-tst-mkr-02:
     plc-tst-motion-sync:
-    plc-tst-sxr-motion:
     plc-ued-um1:
     plc-xpp-granite-mot:
-    plc-xpp-pulsepicker-motion:
 tcbsd_vms:
   hosts:
     test-plc-01:
