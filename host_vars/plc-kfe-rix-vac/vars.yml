@@ -130,3 +130,5 @@ fixed_xar_version: 4026.3.55
 #
 ## Alternatively, only add missing routes from the list:
 #tc_add_missing_static_routes: []
+install_plcsnapshotd: true
+install_ncsnapshotd: false
