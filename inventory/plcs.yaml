@@ -16,6 +16,7 @@ tcbsd_plcs:
     mec_all:
     las_all:
     tst_all:
+    icl_all:
 kfe_all:
   hosts:
     plc-kfe-n2:
@@ -76,7 +77,6 @@ xcs_all:
     plc-xcs-fpms:
 mfx_all:
   hosts:
-    plc-mfx-bsm:
 cxi_all:
   hosts:
     plc-cxi-cvmi:
@@ -106,3 +106,6 @@ tst_all:
 tcbsd_vms:
   hosts:
     test-plc-01:
+icl_all:
+  hosts:
+    plc-mfx-bsm:
